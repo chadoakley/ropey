@@ -192,13 +192,8 @@ mod rope_builder;
 mod slice;
 mod tree;
 
-pub mod brackets;
 pub mod iter;
 pub mod str_utils;
-pub mod visual_width;
-
-#[cfg(target_arch = "wasm32")]
-pub mod wasm_exports;
 
 use std::ops::Bound;
 
