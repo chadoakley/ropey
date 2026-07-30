@@ -12,6 +12,9 @@ keywords = ["rope", "text", "edit", "buffer"]
 categories = ["text-processing", "data-structures"]
 exclude = ["/design/*", "/benches/*.txt", "/fuzz/**", "/.github/*"]
 
+[lib]
+crate-type = ["cdylib", "rlib"]
+
 [features]
 default = ["unicode_lines", "simd"]
 cr_lines = [] # Enable recognizing carriage returns as line breaks.
