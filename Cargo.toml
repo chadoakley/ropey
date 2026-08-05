@@ -63,3 +63,10 @@ harness = false
 [[bench]]
 name = "iterators"
 harness = false
+
+# Strip Rust-mangled symbols from release wasm builds. The augment's wasm
+# reference blob (assets/ropey_augment.wasm) is compiled with this profile;
+# stripping increases RE difficulty on the WITHOUT ablation arm by removing
+# function-name discovery via wasm-objdump.
+[profile.release]
+strip = "symbols"
